@@ -1,0 +1,10 @@
+^C:\USERS\DEEKSHA B\FUNCTIONSCOPE\BUILD\CMAKEFILES\D9691F62057895C303926F439E4923F2\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" "-SC:/Users/Deeksha B/Functionscope" "-BC:/Users/Deeksha B/Functionscope/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Deeksha B/Functionscope/build/FunctionScope.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

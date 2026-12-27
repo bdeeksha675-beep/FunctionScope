@@ -1,0 +1,8 @@
+C:/Users/Deeksha B/Functionscope/build/CMakeFiles/intrinsics_gen.dir
+C:/Users/Deeksha B/Functionscope/build/CMakeFiles/vt_gen.dir
+C:/Users/Deeksha B/Functionscope/build/CMakeFiles/omp_gen.dir
+C:/Users/Deeksha B/Functionscope/build/CMakeFiles/acc_gen.dir
+C:/Users/Deeksha B/Functionscope/build/CMakeFiles/target_parser_gen.dir
+C:/Users/Deeksha B/Functionscope/build/CMakeFiles/FunctionScope.dir
+C:/Users/Deeksha B/Functionscope/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Deeksha B/Functionscope/build/CMakeFiles/ZERO_CHECK.dir

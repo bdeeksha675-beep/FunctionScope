@@ -1,0 +1,7 @@
+Package: zstd
+Version: 1.6.0
+Depends: vcpkg-cmake:x64-windows, vcpkg-cmake-config:x64-windows
+Architecture: x64-windows-static
+Multi-Arch: same
+Abi: 7313da246ba09c900a26961085320430be88fff7c968ed69c671d74dc28f819e
+Description: Zstandard - Fast real-time compression algorithm

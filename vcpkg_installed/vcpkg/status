@@ -1,0 +1,23 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4b022bfc375f020539cbdbb7edd72c32195ba920e35274a00e19bbceb4511147
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 8acfb33538ce3559141cf01ee368654666f0e8d75f8ca8193af99610d75c19cb
+Status: install ok installed
+
+Package: zlib
+Version: 1.4
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 6c517b1e048223df1d7e79df12c8bc2e44791a16b9457c01ef95f8f3d38083ea
+Description: A compression library
+Status: install ok installed
+

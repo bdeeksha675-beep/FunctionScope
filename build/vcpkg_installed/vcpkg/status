@@ -1,0 +1,32 @@
+Package: vcpkg-cmake-config
+Version: 2026-07-21
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4b022bfc375f020539cbdbb7edd72c32195ba920e35274a00e19bbceb4511147
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2026-11-09
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 8acfb33538ce3559141cf01ee368654666f0e8d75f8ca8193af99610d75c19cb
+Status: install ok installed
+
+Package: zlib
+Version: 1.4
+Depends: vcpkg-cmake:x64-windows, vcpkg-cmake-config:x64-windows
+Architecture: x64-windows-static
+Multi-Arch: same
+Abi: f9e0a59bbaf837ceba09a4328fcea1735b550763195587960dfdf02ba68af8a8
+Description: A compression library
+Status: install ok installed
+
+Package: zstd
+Version: 1.6.0
+Depends: vcpkg-cmake:x64-windows, vcpkg-cmake-config:x64-windows
+Architecture: x64-windows-static
+Multi-Arch: same
+Abi: 7313da246ba09c900a26961085320430be88fff7c968ed69c671d74dc28f819e
+Description: Zstandard - Fast real-time compression algorithm
+Status: install ok installed
+
